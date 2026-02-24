@@ -1,0 +1,43 @@
+{
+    "__mock": {
+        "mode": "success"
+    },
+    "page": {
+        "back_label": "← 결과로 돌아가기"
+    },
+    "view": {
+        "id": "p1",
+        "name": "메디힐 티트리 에센셜 마스크",
+        "brand": "Mediheal",
+        "image": "/images/dummy_p1.png",
+        "price": "₩18,000",
+        "description": "트러블 피부의 진정과 수분 공급을 위한 국민 마스크팩. 약국 및 올리브영에서 판매 1위.",
+        "reason": "티트리 성분이 피부 트러블을 케어하고, 히알루론산이 수분을 채워줍니다. 끈적임 없는 수분막이 형성됩니다.",
+        "key_ingredients": [
+            {
+                "name": "티트리 추출물",
+                "effect": "항균 및 진정"
+            },
+            {
+                "name": "병풀 추출물",
+                "effect": "피부 장벽 강화"
+            },
+            {
+                "name": "히알루론산",
+                "effect": "즉각적인 수분 충전"
+            }
+        ],
+        "skin_types": [
+            "민감성",
+            "트러블성",
+            "지성"
+        ],
+        "is_saved": false
+    },
+    "actions": {
+        "save_button_label_default": "저장하기",
+        "save_button_label_saved": "저장됨 ✓",
+        "snackbar_message": "저장 목록에 추가되었습니다.",
+        "report_cta_label": "이 제품 포함 루틴 리포트 받기 →"
+    }
+}

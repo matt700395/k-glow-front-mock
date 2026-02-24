@@ -1,0 +1,97 @@
+{
+    "__mock": {
+        "mode": "success"
+    },
+    "page": {
+        "premium_badge": "✨ PREMIUM REPORT",
+        "title": "민감성 수분 부족 피부를 위한 진정 & 수분 루틴",
+        "generated_for": "\"민감한데 끈적임 싫고 속건조 잡히는 크림\""
+    },
+    "view": {
+        "am_routine": [
+            {
+                "step": 1,
+                "category": "클렌징",
+                "product": "약산성 클렌저",
+                "instruction": "물 세안 또는 약산성 폼 클렌저로 가볍게. 고온의 물은 피할 것."
+            },
+            {
+                "step": 2,
+                "category": "토너",
+                "product": "수딩 토너",
+                "instruction": "화장솜에 덜어 결대로 가볍게 닦아내기. 문지르지 않는다."
+            },
+            {
+                "step": 3,
+                "category": "세럼",
+                "product": "나이아신아마이드 세럼",
+                "instruction": "2~3방울 얼굴 전체에 가볍게 두드려 흡수. 눈가 제외."
+            },
+            {
+                "step": 4,
+                "category": "크림",
+                "product": "닥터지 레드 블레미쉬 크림",
+                "instruction": "쌀알 2개 크기로 얼굴 전체 바른 후 가볍게 흡수."
+            },
+            {
+                "step": 5,
+                "category": "선크림",
+                "product": "SPF50+ 선크림",
+                "instruction": "2핑거 룰 준수. 자외선 노출 15분 전 도포."
+            }
+        ],
+        "pm_routine": [
+            {
+                "step": 1,
+                "category": "클렌징 1차",
+                "product": "클렌징 오일/밤",
+                "instruction": "마른 손에 덜어 메이크업과 선크림 녹이기."
+            },
+            {
+                "step": 2,
+                "category": "클렌징 2차",
+                "product": "순한 폼 클렌저",
+                "instruction": "미온수로 완전히 헹구기."
+            },
+            {
+                "step": 3,
+                "category": "토너",
+                "product": "수딩 진정 토너",
+                "instruction": "손바닥으로 가볍게 흡수. 3번 레이어링 가능."
+            },
+            {
+                "step": 4,
+                "category": "앰플",
+                "product": "메디힐 티트리 앰플",
+                "instruction": "트러블 부위에 집중 도포. 전체는 얇게."
+            },
+            {
+                "step": 5,
+                "category": "크림",
+                "product": "이니스프리 비자 수분크림",
+                "instruction": "푸짐하게 발라 수분 장벽 형성. 수면 팩 대용 가능."
+            }
+        ],
+        "cautions": [
+            "AHA/BHA 성분과 비타민C 세럼은 같은 타임에 동시 사용을 피하세요.",
+            "레티놀 제품은 PM 루틴 2주 후 피부 적응 후에 추가하세요.",
+            "선크림은 실내에서도 SPF30 이상을 유지하세요."
+        ],
+        "alternative_products": [
+            {
+                "original": "닥터지 레드 블레미쉬 크림",
+                "alternative": "아벤느 트릭세라 시카 크림",
+                "reason": "비슷한 진정 효과, 더 가벼운 텍스처"
+            },
+            {
+                "original": "이니스프리 비자 수분크림",
+                "alternative": "라운드랩 1025 독도 크림",
+                "reason": "성분 안전성 높고 자극 최소화"
+            }
+        ]
+    },
+    "actions": {
+        "share_label": "루틴 공유하기",
+        "home_label": "홈으로 돌아가기"
+    }
+}

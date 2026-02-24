@@ -1,0 +1,57 @@
+{
+    "__mock": {
+        "mode": "success"
+    },
+    "page": {
+        "analyzed_query": "민감한데 끈적임 싫고 속건조 잡히는 크림",
+        "result_count": 4
+    },
+    "view": {
+        "query_summary": "민감성 피부 + 수분 충전 + 논-그리지 텍스처",
+        "results": [
+            {
+                "id": "p1",
+                "name": "메디힐 티트리 에센셜 마스크",
+                "brand": "Mediheal",
+                "image": "/images/dummy_p1.png",
+                "price": "₩18,000",
+                "reason": "티트리 성분이 트러블을 진정시키고, 끈적임 없이 순간 수분을 채워줍니다."
+            },
+            {
+                "id": "p2",
+                "name": "닥터지 레드 블레미쉬 클리어 수딩 크림",
+                "brand": "Dr.G",
+                "image": "/images/dummy_p2.png",
+                "price": "₩23,000",
+                "reason": "5종 민감성 테스트 완료, 가벼운 젤 타입으로 촉촉하지만 끈적이지 않습니다."
+            },
+            {
+                "id": "p3",
+                "name": "이니스프리 비자 수분크림",
+                "brand": "Innisfree",
+                "image": "/images/dummy_p3.png",
+                "price": "₩16,000",
+                "reason": "제주 비자나무 추출물로 장벽을 강화하며 72시간 수분 유지를 돕습니다."
+            },
+            {
+                "id": "p4",
+                "name": "코스알엑스 달팽이 수리 크림",
+                "brand": "COSRX",
+                "image": "/images/dummy_p4.png",
+                "price": "₩28,000",
+                "reason": "달팽이 분비물 여과물이 손상된 피부 장벽을 회복시키고 수분을 잠가줍니다."
+            }
+        ],
+        "report_cta": {
+            "title": "이 제품들로 구성된 완벽한 AM/PM 루틴이 궁금하다면?",
+            "description": "전문가 루틴 리포트로 순서, 주의사항, 대체 제품까지 확인하세요.",
+            "price": "$1.99",
+            "button_label": "프리미엄 루틴 리포트 받기"
+        }
+    },
+    "actions": {
+        "card_click": "GO_TO_PRODUCT_DETAIL",
+        "heart_click": "TOGGLE_SAVE",
+        "cta_click": "GO_TO_CHECKOUT"
+    }
+}

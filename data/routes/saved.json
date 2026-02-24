@@ -1,0 +1,24 @@
+{
+    "__mock": {
+        "mode": "success"
+    },
+    "page": {
+        "title": "Saved Products",
+        "subtitle": "내가 저장한 제품 목록"
+    },
+    "view": {
+        "saved_items": [
+            {
+                "id": "p1",
+                "name": "메디힐 티트리 에센셜 마스크",
+                "brand": "Mediheal",
+                "image": "/images/dummy_p1.png",
+                "price": "₩18,000"
+            }
+        ]
+    },
+    "actions": {
+        "remove_label": "저장 취소",
+        "empty_cta_label": "제품 탐색하러 가기"
+    }
+}

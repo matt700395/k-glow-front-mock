@@ -1,0 +1,40 @@
+{
+    "__mock": {
+        "mode": "success"
+    },
+    "page": {
+        "title": "Premium Routine Report",
+        "subtitle": "결제 후 즉시 열람 가능합니다."
+    },
+    "view": {
+        "product": {
+            "name": "K-Glow Premium Routine Report",
+            "description": "AM/PM 완전 루틴 + 성분 주의사항 + 대체 제품까지 포함한 전문가 루틴 설계도",
+            "price_usd": "$1.99",
+            "price_krw": "₩2,700"
+        },
+        "payment_methods": [
+            {
+                "id": "card",
+                "label": "신용/체크카드 (테스트)"
+            },
+            {
+                "id": "toss",
+                "label": "토스페이 (테스트)"
+            }
+        ],
+        "card_form": {
+            "fields": [
+                "카드 번호 (16자리)",
+                "유효기간 (MM/YY)",
+                "CVC"
+            ]
+        }
+    },
+    "actions": {
+        "pay_button_label": "Pay $1.99",
+        "loading_message": "결제 처리 중...",
+        "success_message": "결제가 완료되었습니다! 🎉",
+        "redirect_path": "/report/r1"
+    }
+}

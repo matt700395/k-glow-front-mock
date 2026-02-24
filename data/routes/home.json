@@ -1,0 +1,18 @@
+{
+  "__mock": { "mode": "success" },
+  "page": {
+    "hero_title": "Tell me your skin story.",
+    "hero_subtitle": "K-Glow understands your words and finds the perfect routine for you."
+  },
+  "view": {
+    "placeholders": [
+      "민감한데 끈적임 싫고 속건조 잡히는 크림 추천해줘",
+      "우아한 로즈 느낌 립, 과하지 않게",
+      "트러블 피부에 맞는 순한 클렌저",
+      "수분 장벽 강화에 좋은 세럼 알려줘"
+    ]
+  },
+  "actions": {
+    "submit_label": "추천 받기"
+  }
+}

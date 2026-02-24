@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    // Local images from /public are handled automatically
+    remotePatterns: [],
+  },
 };
 
 export default nextConfig;

@@ -1,4 +1,4 @@
-# K-Glow PRD v1.3
+# K-Glow PRD
 Natural Language 기반 K-Beauty 추천 & 루틴 리포트 서비스
 
 ────────────────────────────────────────
